@@ -1,0 +1,165 @@
+/* DARK NEON THEME */
+body {
+  background: #0d0d0d;
+  color: #e5e5e5;
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: #4df3ff;
+  text-shadow: 0 0 10px #4df3ff;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.btn.neon {
+  background: #00c8ff;
+  color: black;
+  box-shadow: 0 0 10px #00c8ff;
+}
+
+.btn.edit {
+  background: #ffd43b;
+}
+
+.btn.delete {
+  background: #ff4444;
+  color: white;
+}
+
+.search-box {
+  margin: 20px 0;
+}
+
+.search-input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #111;
+  color: white;
+}
+
+.grid {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.grid th {
+  background: #1a1a1a;
+  padding: 14px;
+  color: #00eaff;
+  text-shadow: 0 0 8px #00eaff;
+}
+
+.grid td {
+  padding: 12px;
+  border-bottom: 1px solid #222;
+}
+
+.grid tr:hover {
+  background: #1f1f1f;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+.pager {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.pager button {
+  padding: 6px 12px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+}
+
+.pager .active {
+  background: #00eaff;
+  color: black;
+  font-weight: bold;
+}
+
+/* SLIDE PANEL */
+.side-panel {
+  position: fixed;
+  right: -350px;
+  top: 0;
+  width: 350px;
+  height: 100%;
+  background: #121212;
+  padding: 20px;
+  border-left: 2px solid #00eaff;
+  box-shadow: -5px 0 15px rgba(0, 238, 255, 0.3);
+  transition: 0.35s ease;
+  z-index: 1000;
+}
+
+.side-panel.open {
+  right: 0;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  padding: 5px 10px;
+  background: #ff4444;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.side-panel input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px 0;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #191919;
+  color: #eee;
+}
+
+.save-btn {
+  width: 100%;
+  margin-top: 10px;
+}
